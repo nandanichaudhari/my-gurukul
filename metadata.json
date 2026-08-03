@@ -1,0 +1,6 @@
+{
+  "name": "My Gurukul",
+  "description": "A world-class luxury education brand bringing Sanatan wisdom to modern life.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
